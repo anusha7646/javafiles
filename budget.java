@@ -44,7 +44,7 @@ class budget {
                 System.out.println("Available Budget: " + (budget - total));
             }
         }
-
+        
         System.out.println("\nShopping Completed");
         System.out.println("Total Products Added: " + count);
         System.out.println("Final Shopping Amount: " + total);
