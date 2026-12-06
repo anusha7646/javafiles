@@ -1,8 +1,9 @@
 import java.io.*;
+import java.util.*;
 
 class armstrong{
    public static void main(String []args){
-    int num=153;
+    for (int num = 100; num <= 999; num++){
     int temp=num;
     int sum=0;
     while(temp>0){
@@ -16,6 +17,6 @@ class armstrong{
     else{
        System.out.println("It is not armstrong number");
     }
-    
+    }  
 }
 }
